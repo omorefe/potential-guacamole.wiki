@@ -14,6 +14,6 @@
 3. Head over to the 'Load Unpacked' button, and click it
 4. Navigate to the directory in which you saved the `click_game` file. And select it.
 
-## There you go, it should be installed. If you have any questions or need a more detailed walk-through, you can contact me on discord at `AwesomeDude3247#6805`
+#### There you go, it should be installed. If you have any questions or need a more detailed walk-through, you can contact me on discord at `AwesomeDude3247#6805`
 
 *the 'Edge' instructions work for chrome, also.
