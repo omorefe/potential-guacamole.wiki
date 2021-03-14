@@ -1,8 +1,9 @@
 **Note: this extension *does not* work on browsers other than Chrome or Edge. Unless Firefox, Opera, Brave, etc add support for Chrome's extension API, then it will continue to be browser-specific**
 
-- Check out the [releases](https://github.com/OfficialAwesomeDude/potential-guacomole/releases) section for the files to download. Expand the Assets (if they aren't already) and download the `Source Code (zip)` file.
+- Check out the [releases](https://github.com/OfficialAwesomeDude/potential-guacomole/releases) section for the files to download. Expand the Assets (if they aren't already) and download the `click_game.zip` file. (it may be named different).
 - Once that's done downloading, open it up in your file explorer, and extract it into a folder with 7zip or a native file extraction program.
-- Take that folder, open it up, and locate the `click_game` folder that might be a directory or two down. Drag that folder into a preferred destination, somewhere where it will not be deleted and can stay while you use the extension.
+- (You may need to get rid of a root directory or two; you want the manifest file, and popup/resources folders to be right inside the folder. No sub-folders)
+- Drag the root folder into a preferred destination, somewhere where it will not be deleted and can stay while you use the extension.
 
 ### Case 1: You are using Chrome 🤮
 1. Uninstall Chrome
