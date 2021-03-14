@@ -11,10 +11,10 @@
 3. Continue from Case 2*
 ### Case 2: You are using Edge 😎
 1. Go to `edge://extensions` in your URL bar.
-2. Check to make sure that 'Developer Mode' is turned on. The toggle is on the bottom left. (top right, if chrome)
+2. Check to make sure that 'Developer Mode' is turned on. The toggle is on the bottom left.
 3. Head over to the 'Load Unpacked' button, and click it
 4. Navigate to the directory in which you saved the `click_game` file. And select it.
 
 #### There you go, it should be installed. If you have any questions or need a more detailed walk-through, you can contact me on discord at `AwesomeDude3247#6805`
 
-*the 'Edge' instructions work for chrome, also.
+*the 'Edge' instructions work for chrome, also. Differences: 1) develepor mode button is top right on chrome, and extensions page url is `chrome://extensions`
